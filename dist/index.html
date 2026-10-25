@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#164e3f">
+ <meta name="description" content="Тренер по дискретной математике: 5 тем, диагностика знаний, понятные объяснения и план повторения по материалам МАИ.">
+ <title>Дискретно — математика шаг за шагом</title>
+ <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23164e3f'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-size='31' fill='%23d8edb3'%3E∩%3C/text%3E%3C/svg%3E">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <a class="skip" href="#main">Перейти к содержимому</a>
+ <div class="app-shell">
+ <aside class="sidebar" aria-label="Главная навигация">
+  <a href="#home" class="brand"><span class="brand-symbol">∩</span><span>дискретно<span class="brand-caption">понять. попробовать. повторить.</span></span></a>
+  <p class="nav-label">ТВОЁ ОБУЧЕНИЕ</p>
+  <nav id="navigation"></nav>
+  <div class="sidebar-note"><span class="tiny-symbol">✳</span><strong>По одной теме за раз</strong><p>Ошибки покажут, что повторить дальше.</p></div>
+  <div class="sidebar-footer"><span class="avatar">ДМ</span><div><strong>Личное пространство</strong><small id="save-status">Прогресс в этом браузере</small></div></div>
+ </aside>
+ <div class="workspace">
+  <header class="topbar"><span class="breadcrumb">Дискретная математика <span>/</span> <b id="page-label">Обзор</b></span><span class="course-tag"><i></i> Первый курс · МАИ</span></header>
+  <div id="storage-warning" class="storage-warning" hidden>Браузер не разрешает сохранение. Можно заниматься сейчас, но прогресс может исчезнуть после закрытия страницы.</div>
+  <main id="main" tabindex="-1"></main>
+  <footer class="page-footer"><span>Небольшие шаги к понятной математике.</span><a href="#sources">Материалы и методика <span>↗</span></a></footer>
+ </div>
+ </div>
+ <div id="toast" class="toast" role="status"></div>
+ <script type="module" src="app.js"></script>
+</body></html>
