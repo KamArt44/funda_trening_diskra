@@ -3,7 +3,7 @@
 <head>
  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#164e3f">
- <meta name="description" content="Тренер по дискретной математике: 5 тем, диагностика знаний, понятные объяснения и план повторения по материалам МАИ.">
+ <meta name="description" content="Тренер по дискретной математике: 6 тем, диагностика знаний, понятные объяснения и план повторения по материалам МАИ.">
  <title>Дискретно — математика шаг за шагом</title>
  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23164e3f'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-size='31' fill='%23d8edb3'%3E∩%3C/text%3E%3C/svg%3E">
  <link rel="stylesheet" href="styles.css">
@@ -19,12 +19,23 @@
   <div class="sidebar-footer"><span class="avatar">ДМ</span><div><strong>Личное пространство</strong><small id="save-status">Прогресс в этом браузере</small></div></div>
  </aside>
  <div class="workspace">
-  <header class="topbar"><span class="breadcrumb">Дискретная математика <span>/</span> <b id="page-label">Обзор</b></span><span class="course-tag"><i></i> Первый курс · МАИ</span></header>
+  <header class="topbar"><span class="breadcrumb">Дискретная математика <span>/</span> <b id="page-label">Обзор</b></span><div class="topbar-actions"><div id="streak" class="streak" role="status"><span aria-hidden="true">🔥</span><strong id="streak-count" aria-hidden="true">0</strong><span>Серия</span></div><span class="course-tag"><i></i> Первый курс · МАИ</span></div></header>
   <div id="storage-warning" class="storage-warning" hidden>Браузер не разрешает сохранение. Можно заниматься сейчас, но прогресс может исчезнуть после закрытия страницы.</div>
   <main id="main" tabindex="-1"></main>
   <footer class="page-footer"><span>Небольшие шаги к понятной математике.</span><a href="#sources">Материалы и методика <span>↗</span></a></footer>
  </div>
  </div>
+ <dialog id="attempt-dialog" aria-labelledby="attempt-dialog-title" aria-describedby="attempt-dialog-description">
+  <form method="dialog">
+   <h2 id="attempt-dialog-title">Есть незавершённая попытка</h2>
+   <p id="attempt-dialog-description">Можно продолжить её или начать новую. Уже проверенные ответы сохранятся в плане.</p>
+   <div class="attempt-dialog-actions">
+    <button class="text-button" value="cancel">Отмена</button>
+    <button class="secondary" value="resume" autofocus>Продолжить прежнюю</button>
+    <button class="primary" value="new">Начать новую</button>
+   </div>
+  </form>
+ </dialog>
  <div id="toast" class="toast" role="status"></div>
  <script type="module" src="app.js"></script>
 </body></html>

@@ -5,3 +5,45 @@
 @media(max-width:760px){main{padding:25px 22px}.topbar{height:66px;padding:0 22px}.breadcrumb{font-size:10px}.breadcrumb span{padding:0 6px}.course-tag{display:none}.content-row{grid-template-columns:1fr}.aside-card{display:grid;grid-template-columns:1fr auto;gap:8px 25px}.aside-card .plan-art{display:none}.aside-card p{margin-top:3px}.aside-card .primary{grid-column:2;grid-row:1/4;width:auto;align-self:center;margin:0}.aside-card .small-line{margin-top:3px}.welcome-row h1{font-size:26px}.date-label{display:none}.hero{min-height:260px;padding:27px}.hero h1{font-size:29px}.hero-art{right:-62px;top:20px;opacity:.4;width:225px}.hero-copy{max-width:91%}.hero p{max-width:320px}.hero-meta{font-size:9px}.stat-grid{gap:10px}.stat-card{padding:16px 12px;gap:10px}.stat-icon{display:none}.stat-value{font-size:22px}.stat-caption{font-size:9px}.topic-info h3{font-size:12px}.topic-info p{max-width:none}.row-progress{width:100px}.practice-grid{grid-template-columns:1fr}.practice-card{padding:22px}.quiz-layout{grid-template-columns:1fr}.quiz-side{display:none}.question-card{padding:25px}.question-card h1{font-size:23px}.page-footer{margin:0 22px;font-size:8px}.result-grid{grid-template-columns:1fr}.result-hero{padding:26px;gap:22px}.score-circle{width:90px;height:90px}.score-circle div{font-size:25px}.result-hero h1{font-size:24px}.source-cards{grid-template-columns:1fr}.source-card p{min-height:0}.source-card{padding:20px}.source-card .book{display:none}.source-card a{margin-top:12px}.plan-settings{align-items:flex-start;flex-direction:column;gap:14px}.plan-item{gap:13px;padding:18px;flex-wrap:wrap}.plan-date{display:none}.plan-item .primary{font-size:10px;min-height:34px;padding:9px 12px}.plan-number{width:28px;height:28px}.plan-item h3{font-size:12px}.plan-item p{font-size:10px}.plan-item .plan-info{min-width:150px}.lesson{padding:23px}.lesson h1{font-size:25px}.lesson li{font-size:13px}.danger-zone{align-items:flex-start;flex-direction:column}.page-intro h1{font-size:30px}}
 @media(max-width:480px){.sidebar{inset:auto 0 0 0;width:100%;height:64px;border-right:0;border-top:1px solid var(--line);padding:0 5px;background:#fff;z-index:30}.sidebar .brand{display:none}nav{margin:0;display:flex;flex-direction:row;justify-content:space-around;gap:0;height:64px}.nav-link{padding:9px 5px;flex-direction:column;gap:5px;font-size:8px;border-radius:0;min-width:58px}.nav-link>span{display:block}.nav-link .nav-count{display:none}.nav-link svg{width:18px;height:18px}.nav-link.active{background:#f2f6eb;color:#164e3f}.workspace{margin:0;width:100%;padding-bottom:64px}.topbar{height:58px;padding:0 20px}main{padding:23px 18px}.welcome-row{margin-bottom:20px}.welcome-row h1{font-size:26px}.muted{font-size:12px}.hero{padding:24px 22px;min-height:278px}.hero h1{font-size:29px;letter-spacing:-1px}.hero-art{width:185px;right:-75px;top:61px;opacity:.28}.hero-copy{max-width:100%}.hero p{max-width:260px}.hero-buttons{gap:12px;align-items:flex-start;flex-direction:column}.hero .primary{font-size:11px}.stat-card{padding:15px 11px}.stat-value{font-size:22px}.stat-value span{font-size:11px}.stat-caption{line-height:1.5;font-size:9px;min-height:27px}.stat-grid{margin-top:15px;gap:9px}.content-row{margin-top:27px}.section-heading h2{font-size:17px}.section-heading small{font-size:9px}.topic-symbol{width:35px;height:35px;font-size:23px}.topic-row{gap:10px;padding:14px 11px}.topic-info h3{font-size:11px}.topic-info p{font-size:9px;line-height:1.6}.row-progress{width:50px}.row-progress span{font-size:9px}.row-arrow{display:none}.aside-card{padding:20px;display:block}.aside-card .primary{width:100%;margin-top:18px}.aside-card p{margin-top:10px}.aside-card .small-line{margin-top:13px}.page-footer{margin:0 20px;line-height:1.8;gap:12px}.page-footer>span{max-width:150px}.question-card{padding:22px 18px}.question-card h1{font-size:22px;margin:20px 0}.quiz-actions{align-items:stretch;flex-direction:column-reverse;gap:7px}.quiz-actions .primary{width:100%}.hint-btn{justify-content:center}.result-hero{flex-direction:column;text-align:center;gap:20px}.result-hero .eyebrow{justify-content:center}.result-hero .hero-buttons{align-items:center}.result-hero h1{font-size:24px}.panel{padding:22px 18px}.plan-item .plan-info{min-width:180px}.plan-item>.primary{margin-left:41px}.date-controls{width:100%}.plan-settings{padding:18px}.lesson-actions{align-items:stretch;flex-direction:column-reverse}.lesson-actions .primary{width:100%}.resume-banner{padding:13px;gap:10px}.resume-banner .secondary{font-size:9px;padding:7px 9px}.history-row{gap:10px;font-size:11px}.storage-warning{margin:12px 18px 0;font-size:11px}.toast{bottom:80px;left:50%;min-width:260px;text-align:center}.page-intro h1{font-size:28px}.practice-card h2{font-size:18px}.eyebrow{font-size:9px;letter-spacing:1.4px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid #e8dfd3;
+  border-radius: 999px;
+  color: #65472d;
+  background: #fffaf3;
+  white-space: nowrap;
+  font-size: .82rem;
+}
+.streak[data-active="true"] {
+  border-color: #efbe81;
+  background: #ffecd2;
+  color: #814008;
+}
+.streak[data-active="false"] > span:first-child { filter: grayscale(.85); }
+.lesson-extras-title { margin-top: 24px; }
+.lesson-extras { display: grid; gap: 8px; margin-bottom: 18px; }
+.lesson-extras summary { padding: 12px 16px; }
+.lesson-extras .review-body { padding: 0 16px 12px; }
+.source-card a { display: block; width: fit-content; margin-top: 8px; }
+#attempt-dialog {
+  width: min(94vw, 540px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 15px 65px #18352d33;
+}
+#attempt-dialog::backdrop { background: #142e27a6; }
+#attempt-dialog h2 { margin: 0 0 8px; }
+#attempt-dialog p { line-height: 1.6; margin-bottom: 20px; }
+.attempt-dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
