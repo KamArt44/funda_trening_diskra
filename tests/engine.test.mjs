@@ -94,10 +94,14 @@ test('Сохранение предыдущей версии сохраняет 
  state.session=legacySession;
  assert.equal(restoreState(JSON.stringify(state)).session.ids.length,20);
 });
-test('Все учебные ссылки указывают на PDF в составе проекта', () => {
- for (const source of SOURCES) for (const path of [source.url, source.guide].filter(Boolean)) {
-  assert.match(path, /^materials\/[a-z\d-]+\.pdf$/);
-  const bytes = readFileSync(new URL('../dist/'+path, import.meta.url));
-  assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+test('Все четыре работы и конспекты открываются из PDF в составе проекта', () => {
+ assert.deepEqual(SOURCES.map(source => source.id), ['r1', 'r2', 'r3', 'r4']);
+ for (const {id, url, guide} of SOURCES) {
+  assert.equal(url, 'materials/'+id+'.pdf');
+  assert.equal(guide, 'materials/'+id+'-notes.pdf');
+  for (const path of [url, guide]) {
+   const bytes = readFileSync(new URL('../dist/'+path, import.meta.url));
+   assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+  }
  }
 });

@@ -1,8 +1,8 @@
 export const SOURCES = [
- {id:'r1',title:'Работа № 1',subtitle:'Булевы функции и таблицы истинности',url:'materials/r1-notes.pdf',label:'Конспект по темам (PDF)'},
- {id:'r2',title:'Работа № 2',subtitle:'Алгебраические структуры, индукция и теория чисел',url:'materials/r2-notes.pdf',label:'Конспект по темам (PDF)'},
- {id:'r3',title:'Работа № 3',subtitle:'Арифметические функции и тождества',url:'materials/r3-notes.pdf',label:'Конспект по темам (PDF)'},
- {id:'r4',title:'Работа № 4',subtitle:'Производящие функции и деревья выражений',url:'materials/r4.pdf',label:'Задания МАИ (PDF)',guide:'materials/r4-notes.pdf'}
+ {id:'r1',title:'Работа № 1',subtitle:'Булевы функции и таблицы истинности',url:'materials/r1.pdf',guide:'materials/r1-notes.pdf'},
+ {id:'r2',title:'Работа № 2',subtitle:'Алгебраические структуры, индукция и теория чисел',url:'materials/r2.pdf',guide:'materials/r2-notes.pdf'},
+ {id:'r3',title:'Работа № 3',subtitle:'Арифметические функции и тождества',url:'materials/r3.pdf',guide:'materials/r3-notes.pdf'},
+ {id:'r4',title:'Работа № 4',subtitle:'Производящие функции и деревья выражений',url:'materials/r4.pdf',guide:'materials/r4-notes.pdf'}
 ];
 export const SKILLS_PER_TOPIC = 4;
 export const TOPICS = [

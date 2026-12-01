@@ -27,8 +27,7 @@ function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');cl
 const sourceFor=t=>SOURCES.find(s=>s.id===t.source);
 function sourceLine(topic){
  const source=sourceFor(topic);
- const text=source.guide?source.title:'Конспект к '+source.title.toLowerCase().replace('работа','работе');
- return `<div class="source-line"><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(text)}</a>${source.guide?' · '+esc(topic.ref):''}</div>`;
+ return `<div class="source-line"><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title)}</a> · ${esc(topic.ref)}</div>`;
 }
 const primary=(text,action,extra='')=>`<button class="primary" data-action="${action}" ${extra}>${text} <span class="arrow" aria-hidden="true">↗</span></button>`;
 const heading=(eye,title,description)=>`<div class="page-intro"><div class="eyebrow"><span class="dot"></span>${eye}</div><h1>${title}</h1><p class="muted">${description}</p></div>`;
@@ -47,11 +46,11 @@ function plan(){const items=buildPlan(state),answered=Object.keys(state.evidence
 function progress(){const a=state.attempts,diags=a.filter(a=>a.kind==='diagnostic');return `${heading('Сохраняем твои шаги','Прогресс без догадок','Здесь только твои завершённые попытки и последние ответы. Данные сохраняются в этом браузере.')}${!a.length?`<div class="empty"><div class="empty-symbol">↗</div><h2>Первый результат ещё впереди</h2><p>Пройди диагностику или тренировку по одной теме. После завершения здесь появится история.</p>${primary('Начать диагностику','diagnostic')}</div>`:`<div class="result-grid"><section class="panel"><h2>Последние ответы по темам</h2>${TOPICS.map(t=>{const st=topicStats(state,t.id);return `<div class="result-row"><div><span>${t.name}</span><b>${st.correct} / 4</b></div><div class="bar"><i style="width:${st.percent}%"></i></div></div>`;}).join('')}<p class="muted" style="font-size:10px;margin-top:20px">На каждый навык учитывается последний проверенный ответ.</p></section><section class="panel"><h2>Полные диагностики</h2>${diags.length?diags.slice(-5).reverse().map(x=>{const s=score(x);return `<div class="history-row"><div class="history-info"><strong>${s.correct} из ${s.total}</strong><small>${formatDate(x.completedAt)}</small></div><button class="secondary" data-action="result" data-id="${esc(x.id)}">Разбор →</button></div>`;}).join(''):'<p class="muted">Пока есть только тренировки. Полная диагностика покажет результат по всем темам.</p>'}</section></div><section class="panel space-top"><h2>История попыток</h2>${a.slice(-12).reverse().map(x=>{const s=score(x);return `<div class="history-row"><span class="status-dot">✓</span><div class="history-info"><strong>${x.kind==='diagnostic'?'Полная диагностика':esc(TOPICS.find(t=>t.id===x.topicId)?.name||'Тренировка')}</strong><small>${formatDate(x.completedAt)}</small></div><b>${s.correct} / ${s.total}</b><button class="secondary" data-action="result" data-id="${esc(x.id)}">Разбор →</button></div>`;}).join('')}</section>`}<div class="danger-zone"><p>Сброс удалит ответы, план, серию и незавершённую попытку в этом браузере.</p><button class="danger-button" data-action="reset">Сбросить мой прогресс</button></div>`;}
 function formatDate(date){try{return esc(new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(date)));}catch{return 'Дата не указана';}}
 function sources(){
- return `${heading('Учебные материалы','Материалы и методика','Открой PDF, чтобы повторить теорию или посмотреть задания к работе № 4. Все файлы доступны при локальном запуске.')}`
+ return `${heading('Учебные материалы','Материалы и методика','Задания МАИ и конспекты тренажёра для работ № 1–4. Все PDF доступны при локальном запуске.')}`
   + `<div class="source-cards">${SOURCES.map(s=>`<section class="source-card"><div class="book">${icon('sources').replace('<svg','<svg style="width:25px;height:25px"')}</div>
   <h3>${esc(s.title)}</h3><p>${esc(s.subtitle)}</p>
-  <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>
-  ${s.guide?`<a href="${esc(s.guide)}" target="_blank" rel="noopener">Памятка к работе (PDF)</a>`:''}</section>`).join('')}</div>
+  <a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.title)} — задания МАИ (PDF)">Задания МАИ (PDF)</a>
+  <a href="${esc(s.guide)}" target="_blank" rel="noopener" aria-label="${esc(s.title)} — конспект (PDF)">Конспект (PDF)</a></section>`).join('')}</div>
   <section class="panel prose"><h2>Как устроена практика</h2>
   <p>В банке ${QUESTIONS.length} заданий на ${skillCount} навыка. Полная диагностика даёт по одному вопросу на навык, тренировка — четыре вопроса по выбранной теме.</p>
   <p>При повторении меняется вариант задания. Положение вариантов ответа перемешивается. После проверки показывается объяснение решения.</p>
