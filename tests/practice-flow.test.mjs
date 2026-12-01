@@ -45,6 +45,11 @@ test('Кнопка проверки запускает или возобновл
  const dialog = document.querySelector('#attempt-dialog');
 
  assert.match(main.innerHTML, /Проверить себя/);
+ assert.match(main.innerHTML, /href="materials\/r4\.pdf" download="[^"]+\.pdf"/);
+ location.hash = 'sources';
+ const downloads = [...main.innerHTML.matchAll(/href="(materials\/[^"]+\.pdf)" download="[^"]+\.pdf"/g)];
+ assert.equal(new Set(downloads.map(([, path]) => path)).size, 8);
+ location.hash = 'lesson/generating';
  clickPractice('generating');
  assert.equal(location.hash, '#quiz');
  assert.equal(state().session.topicId, 'generating');
