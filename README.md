@@ -13,6 +13,11 @@
 
 Тренажёр опубликован на Render и доступен без установки Python. [Открыть «Дискретно»](https://diskretno-mai.onrender.com/)
 
+## Материалы для защиты
+
+- [Открыть интерактивную презентацию](https://diskretno-mai.onrender.com/defense/)
+- [Скачать речь для защиты (DOCX)](https://diskretno-mai.onrender.com/defense/defense-script.docx)
+
 ## Скачать и запустить локально
 
 Нужен **Python 3**. Команды скачивают ZIP из ветки `main`, распаковывают его и запускают сайт из папки, где рядом лежат `README.md` и `dist/`.
