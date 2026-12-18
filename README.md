@@ -15,6 +15,7 @@
 
 ## Материалы для защиты
 
+- [Открыть отчёт по курсовой работе (PDF)](docs/course-report.pdf) · [Скачать отчёт (Word)](https://raw.githubusercontent.com/KamArt44/funda_trening_diskra/main/docs/course-report.docx)
 - [Открыть интерактивную презентацию](https://diskretno-mai.onrender.com/defense/)
 - [Скачать речь для защиты (DOCX)](https://diskretno-mai.onrender.com/defense/defense-script.docx)
 
@@ -66,7 +67,6 @@ python3 -m http.server 8000 --directory dist
 - `dist/engine.js` — результаты, план повторения и серия занятий.
 - `tests/engine.test.mjs` — автоматические проверки.
 - `.github/skills/discrete-review/SKILL.md` — проверка качества учебных вопросов.
-- [Краткий отчёт по шаблону МАИ](docs/course-report.docx).
 
 ## Использование ИИ и статус курсового проекта
 
