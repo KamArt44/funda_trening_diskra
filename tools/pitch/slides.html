@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#092f29"><title>Дискретно · Артём Камынин и Кирилл Кафтанов · МАИ</title>
+<!-- @@OFL@@ -->
+<style>@font-face{font-family:Manrope;font-display:swap;font-weight:200 800;src:url(data:font/ttf;base64,@@FONT@@) format("truetype")}
+@@CSS@@</style>
+</head><body>
+<div id="stage" tabindex="-1" aria-label="Презентация «Дискретно»">
+<section class="slide dark cover" data-name="Фундаментальная информатика">
+  <canvas id="knot" width="1720" height="1720" aria-hidden="true"></canvas>
+  <div class="over">Московский авиационный институт</div>
+  <h1>Дискретно</h1>
+  <p class="question">Что повторить, если до&nbsp;зачёта<br>остался один вечер?</p>
+  <p class="tagline">Бесплатный тренажёр по дискретной<br>математике для первокурсников</p>
+  <div class="authors"><b>Артём Камынин</b><i></i><b>Кирилл Кафтанов</b></div>
+</section>
+<section class="slide profiles" data-name="Проблема студента">
+  <h2>У обоих <em>20 из 24.</em> Что повторить?</h2>
+  <div class="subline">Два тестовых профиля с одинаковым баллом</div>
+  <div class="matrix">
+   <div class="colheads"><span>Тема</span><strong>Студент А</strong><strong>Студент Б</strong></div>
+   <div id="rows"></div>
+   <div class="conclusions"><span>План на вечер</span><b>Разобрать индукцию</b><b>Повторить четыре темы</b></div>
+  </div>
+  <div class="legend"><i class="yes"></i>Верно<i class="no"></i>Ошибка</div>
+</section>
+<section class="slide proof dark" data-name="Обоснование">
+  <h2>Зачем проверять себя?</h2>
+  <div class="study"><div class="over">Самопроверка в обучении</div>
+    <div class="n">222</div><h3>независимых исследования</h3>
+    <p>Метаанализ данных 48 478 учащихся показал, что проверочные задания в среднем улучшали учебные результаты.</p>
+    <a class="source" href="https://doi.org/10.1037/bul0000309" target="_blank" rel="noopener">Yang и др. · Psychological Bulletin, 2021 <svg viewBox="0 0 24 24" aria-hidden="true" style="display:inline-block;width:.92em;height:.92em;vertical-align:-.08em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+  <div class="built"><div class="over">Что есть в «Дискретно»</div>
+    <div class="facts"><div><b>4</b>работы МАИ</div><div><b>6</b>тем курса</div><div><b>56</b>заданий</div></div>
+    <p>После ошибки студент видит разбор и проверяет тот же навык на другом варианте задания.</p>
+    <div class="caveat">Одногруппники уже попробовали тренажёр. Учебный эффект проверим в пилоте.</div>
+  </div>
+</section>
+<section class="slide demo" data-name="Демонстрация">
+  <div class="demotop">
+    <strong>Два плана подготовки</strong>
+    <div class="live"><button data-profile="a" aria-pressed="true">Студент А</button><button data-profile="b" aria-pressed="false">Студент Б</button>
+    <button id="restart">Сбросить</button></div>
+    <a class="static btn" href="@@URL@@defense/#4" target="_blank" rel="noopener">Запустить показ <svg viewBox="0 0 24 24" aria-hidden="true" style="display:inline-block;width:.92em;height:.92em;vertical-align:-.08em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <a class="btn" href="@@URL@@" target="_blank" rel="noopener">Открыть сайт <svg viewBox="0 0 24 24" aria-hidden="true" style="display:inline-block;width:.92em;height:.92em;vertical-align:-.08em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  </div>
+  <div class="appframe"><iframe title="Тренажёр с тестовыми данными" id="app" sandbox="allow-scripts allow-downloads allow-modals allow-forms"></iframe></div>
+  <span class="demoNote">Тестовые данные · 20 верных ответов из 24 у каждого студента</span>
+</section>
+<section class="slide sell" data-name="Бизнес-модель">
+  <div class="sellback"></div>
+  <h2>За что платит вуз?</h2>
+  <div class="buyer">
+   <div class="over">Кафедра получает</div>
+   <ul>
+    <li><span>01</span>Диагностику по программе своего курса</li>
+    <li><span>02</span>24 задания с проверенными разборами</li>
+    <li><span>03</span>Готовую ссылку для всего потока</li>
+   </ul>
+   <p>Преподаватель выбирает темы. Подбор заданий и настройку берём на себя.</p>
+  </div>
+  <div class="price">
+    <div class="over">Предлагаемая цена</div>
+    <div class="priceNum">45 000 <span>₽</span></div>
+    <h3>за адаптацию модуля</h3>
+    <div class="student"><b>0 ₽</b><span>для студента<br>Все материалы открыты</span></div>
+  </div>
+</section>
+<section class="slide money" data-name="Экономика за семестр">
+  <h2>Сколько может заработать проект?</h2>
+  <div class="adjust"><span>Расчётный сценарий</span>
+    <div class="switch live"><button data-n="1">1 вуз</button><button data-n="2" aria-pressed="true">2 вуза</button><button data-n="3">3 вуза</button></div>
+    <b class="static">2 вуза</b><span>по 45 000 ₽ за модуль</span>
+  </div>
+  <div class="economy"><div class="revenue">Выручка <b id="gross">90 000 ₽</b></div>
+    <div class="moneybar"><div id="surplus"><b id="net">63 000 ₽</b><span>Прибыль до налогов</span></div>
+      <div id="spend"><b id="cost">27 000 ₽</b><span>Расходы</span></div>
+    </div>
+    <div class="ratios"><strong id="rate">70%</strong><span>рентабельность<br>продаж</span>
+      <div class="breakdown"><b id="direct">20 000 ₽</b><span>Адаптация · 10 часов на вуз</span></div>
+      <div class="breakdown"><b>7 000 ₽</b><span>Поддержка сайта и поиск вузов</span></div>
+    </div>
+  </div>
+  <p class="assume">Оценка для готового банка заданий и бесплатного хостинга. Ставка команды — 1 000 ₽ в час.</p>
+</section>
+<section class="slide pilot" data-name="Проверка спроса">
+  <h2>Как поймём, что проект нужен?</h2>
+  <div class="subline">План первого пилота с первокурсниками и двумя кафедрами</div>
+  <div class="road">
+   <article><span>Первое занятие</span><div class="milestone"></div><h3>4 из 5</h3><b>найдут нужную тему</b><p>Как минимум четверо начнут тренировку по слабой теме без подсказки преподавателя.</p></article>
+   <article><span>Через неделю</span><div class="milestone"></div><h3>Прогресс</h3><b>на новом варианте</b><p>Сравним долю верных ответов до и после практики на задачах той же сложности.</p></article>
+   <article><span>После показа кафедрам</span><div class="milestone"></div><h3>1 заказ</h3><b>с оплатой от вуза</b><p>Уточним требования, предложим цену и проверим, уложимся ли в 10 часов работы.</p></article>
+  </div>
+  <p class="pilotend">Это критерии будущей проверки. Решение о расширении примем по итогам пилота.</p>
+</section>
+<section class="slide dark end" data-name="Перспективы">
+  <h2>Ищем кафедру<br>для <em>первого пилота</em></h2>
+  <div class="nextsteps">
+    <div><b>Сейчас</b><p>Выбрать темы и провести занятие с одной группой.</p></div>
+    <div><b>Далее</b><p>Адаптировать курс для других вузов и добавить линейную алгебру.</p></div>
+    <div><b>Рост</b><p>Привлечь ИТ-партнёра для открытого курса и выпустить Android-версию в Google Play.</p></div>
+  </div>
+  <a class="try" href="@@URL@@" target="_blank" rel="noopener">@@QR@@<strong>Попробовать тренажёр <svg viewBox="0 0 24 24" aria-hidden="true" style="display:inline-block;width:.92em;height:.92em;vertical-align:-.08em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"><path d="M5 19 19 5M5 5h14v14"/></svg></strong><span>diskretno-mai.onrender.com</span></a>
+  <p class="credit">Проект осуществлён с помощью ChatGPT.</p>
+</section>
+</div>
+<nav id="controls" aria-label="Управление презентацией">
+  <button id="prev" title="Назад (←)" aria-label="Предыдущий слайд">←</button>
+  <div id="jump"></div>
+  <button id="next" title="Далее (→)" aria-label="Следующий слайд">→</button>
+  <button id="full" title="Полноэкранный режим (F)" aria-label="Полноэкранный режим"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+</nav>
+<script>const APP=@@APP@@;
+@@SCRIPT@@</script></body></html>

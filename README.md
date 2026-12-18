@@ -16,8 +16,16 @@
 ## Материалы для защиты
 
 - [Открыть отчёт по курсовой работе (PDF)](docs/course-report.pdf) · [Скачать отчёт (Word)](https://raw.githubusercontent.com/KamArt44/funda_trening_diskra/main/docs/course-report.docx)
-- [Открыть интерактивную презентацию](https://diskretno-mai.onrender.com/defense/)
-- [Скачать речь для защиты (DOCX)](https://diskretno-mai.onrender.com/defense/defense-script.docx)
+- [Открыть интерактивную презентацию](https://diskretno-mai.onrender.com/defense/) · [Перейти к показу тренажёра](https://diskretno-mai.onrender.com/defense/#4)
+- [Скачать весь комплект для защиты (ZIP)](https://diskretno-mai.onrender.com/defense/diskretno-kit.zip)
+- [Речь в Word](https://diskretno-mai.onrender.com/defense/defense-script.docx) · [Речь в PDF](https://diskretno-mai.onrender.com/defense/defense-script.pdf)
+- [PowerPoint с заметками докладчиков](https://diskretno-mai.onrender.com/defense/diskretno.pptx) · [Слайды в PDF](https://diskretno-mai.onrender.com/defense/diskretno.pdf)
+
+Выступление рассчитано на 5 минут 15 секунд. Артём ведёт слайды 1, 2, 5 и 7, Кирилл — 3, 4, 6 и 8. Речь содержит подсказки для демонстрации, ответы на вопросы и сокращение до пяти минут.
+
+Для показа без сети распакуйте ZIP и откройте `diskretno.html` в Chrome или Edge. Стрелки переключают слайды, цифры 1–8 открывают нужный раздел, F включает полноэкранный режим. На слайде 4 выберите «Студент Б», затем «Материалы» и «Мой план». Кнопка «Сбросить» возвращает первый профиль. Оба профиля используют тестовые ответы и не меняют личный прогресс. На слайде 6 можно менять число вузов. Все финансовые результаты расчётные.
+
+В PowerPoint и PDF кнопка «Запустить показ» открывает интерактивную версию в браузере через интернет. Кнопка «Открыть сайт» и QR-код ведут на обычный тренажёр.
 
 ## Скачать и запустить локально
 

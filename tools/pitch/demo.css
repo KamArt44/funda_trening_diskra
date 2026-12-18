@@ -1,0 +1,25 @@
+/* Larger type, compact layout for a projector. Keep every trainer route accessible. */
+.sidebar{width:254px;padding:24px 18px}.workspace{margin-left:254px;width:calc(100% - 254px)}
+.sidebar-note,.sidebar-footer,.page-footer,.brand-caption{display:none}
+.nav-link{font-size:19px;padding:15px 16px}.nav-link svg{width:23px;height:23px}
+.brand{font-size:30px}.nav-label{margin-top:42px}
+.topbar{height:60px;min-height:60px;padding:0 28px}.breadcrumb,.course-tag,.streak{font-size:16px}
+main{padding:12px 30px}.page-intro{margin-bottom:12px}.page-intro .eyebrow{display:none}
+.page-intro h1{font-size:32px;margin:0 0 6px}.page-intro p{max-width:100%;font-size:16px}
+#main:has(.plan-list){display:flex;flex-direction:column}.plan-settings{order:6;margin-top:24px}
+.plan-list{gap:7px}.plan-item{padding:6px 20px;gap:22px;border-radius:12px}
+.plan-item .pill{float:right;margin:9px 0 0;font-size:15px}
+.plan-number{width:44px;height:44px;font-size:19px}.plan-item h3{font-size:21px}
+.plan-item p,.plan-date{font-size:16px;color:#51655c;margin-top:2px}.plan-date{display:none}
+.plan-item:first-child{border:2px solid #38805d;background:#f3fae5}
+.plan-item .primary,.primary,.secondary,.text-button{font-size:17px}
+.lesson{max-width:100%;padding:20px 34px}.lesson h1{margin:8px 0}.lesson>.topic-symbol{display:none}
+.lesson li{font-size:17px;line-height:1.55;margin-bottom:8px}
+.lesson .example,.lesson .muted,.source-card p,.source-card a,.review-item summary{font-size:17px}
+.lesson-actions{position:sticky;bottom:0;background:white;box-shadow:0 -16px 20px white;padding:10px 0 16px}
+.quiz-container{max-width:100%}.question-card{padding:20px 28px}.question-card h1{font-size:23px;margin:14px 0}
+.option{padding:10px;min-height:46px}.option-text,.hint-btn,.question-meta,.quiz-side p,.feedback p,.hint{font-size:17px}
+.quiz-top{margin:0}.quiz-actions{margin-top:14px}.quiz-progress{margin:10px 0 12px}.source-card h3{font-size:24px}
+.source-line{font-size:14px}.source-cards{gap:10px}.source-card{padding:20px}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{overflow:hidden}}
+.plan-list + p{margin-top:42px!important}
